@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Solutions to PDF",
+  "version": "1.0",
+  "description": "Exports scrollable or iframe Solutions pages to a clean printable PDF.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://*/*"],
+  "action": {
+    "default_title": "Export Solutions to PDF"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

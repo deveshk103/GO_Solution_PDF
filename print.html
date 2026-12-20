@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Print Solutions</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 20px;
+      color: #111;
+      line-height: 1.5;
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      background: #111827;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      z-index: 100;
+    }
+    .toolbar button {
+      background: #4f6ef7;
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    #content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 10px 0;
+      break-inside: avoid;
+    }
+    #content hr { border: 0; border-top: 1px solid #e5e7eb; margin: 16px 0; }
+    @media print {
+      .toolbar { display: none !important; }
+      body { padding: 0; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span id="status">Loading images...</span>
+    <button id="printBtn" type="button">Save as PDF / Print</button>
+  </div>
+  <div id="content"></div>
+  <script src="print.js"></script>
+</body>
+</html>
