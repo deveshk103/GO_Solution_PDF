@@ -6,9 +6,9 @@
   <style>
     body {
       font-family: system-ui, -apple-system, sans-serif;
-      max-width: 840px;
+      max-width: 860px;
       margin: 0 auto;
-      padding: 20px;
+      padding: 18px;
       color: #111;
       line-height: 1.5;
     }
@@ -17,23 +17,73 @@
       top: 0;
       background: #111827;
       color: #fff;
-      padding: 10px 16px;
-      border-radius: 8px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+    .toolbar-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 20px;
-      z-index: 100;
+      gap: 12px;
+      flex-wrap: wrap;
     }
-    .toolbar button {
-      background: #4f6ef7;
-      color: #fff;
-      border: none;
-      padding: 8px 14px;
-      border-radius: 6px;
-      font-weight: 600;
+    .filters {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .pill {
+      background: #1f2937;
+      color: #d1d5db;
+      border: 1px solid #374151;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
       cursor: pointer;
     }
+    .pill.active {
+      background: #4f6ef7;
+      border-color: #4f6ef7;
+      color: #fff;
+      font-weight: 600;
+    }
+    #printBtn {
+      background: #22c55e;
+      color: #052e16;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .q-wrap {
+      border-bottom: 1px solid #e5e7eb;
+      padding: 16px 0;
+      break-inside: avoid;
+    }
+    .q-wrap.hidden { display: none !important; }
+    .q-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 12px;
+    }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+      text-transform: capitalize;
+    }
+    .badge.wrong { background: #fee2e2; color: #991b1b; }
+    .badge.skipped { background: #fef3c7; color: #92400e; }
+    .badge.correct { background: #dcfce7; color: #166534; }
+    .badge.unknown { background: #e5e7eb; color: #374151; }
+    .q-toggle { cursor: pointer; color: #4b5563; display: flex; align-items: center; gap: 5px; }
     #content img {
       max-width: 100%;
       height: auto;
@@ -41,17 +91,20 @@
       margin: 10px 0;
       break-inside: avoid;
     }
-    #content hr { border: 0; border-top: 1px solid #e5e7eb; margin: 16px 0; }
     @media print {
-      .toolbar { display: none !important; }
+      .toolbar, .q-meta { display: none !important; }
       body { padding: 0; max-width: none; }
+      .q-wrap { border-bottom: 1px solid #d1d5db; padding: 10px 0; }
     }
   </style>
 </head>
 <body>
   <div class="toolbar">
-    <span id="status">Loading images...</span>
-    <button id="printBtn" type="button">Save as PDF / Print</button>
+    <div class="toolbar-top">
+      <span id="status">Loading questions...</span>
+      <button id="printBtn" type="button">Save as PDF / Print</button>
+    </div>
+    <div class="filters" id="filters"></div>
   </div>
   <div id="content"></div>
   <script src="print.js"></script>

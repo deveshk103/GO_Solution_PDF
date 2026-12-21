@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      width: 270px;
+      margin: 0;
+      padding: 14px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #111827;
+      color: #f3f4f6;
+    }
+    h2 {
+      font-size: 14px;
+      margin: 0 0 12px;
+      font-weight: 600;
+    }
+    .btn {
+      width: 100%;
+      padding: 9px 12px;
+      margin-bottom: 8px;
+      border: 1px solid #374151;
+      border-radius: 7px;
+      background: #1f2937;
+      color: #f9fafb;
+      font-size: 13px;
+      font-weight: 500;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .btn:hover:not(:disabled) { background: #2d3748; border-color: #4f6ef7; }
+    .btn.primary { background: #4f6ef7; border-color: #4f6ef7; font-weight: 600; }
+    .btn.primary:hover:not(:disabled) { background: #3f5ce0; }
+    .btn:disabled { opacity: 0.55; cursor: wait; }
+    .opt {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      color: #9ca3af;
+      margin-top: 6px;
+      cursor: pointer;
+    }
+    #msg {
+      margin-top: 8px;
+      font-size: 12px;
+      color: #93c5fd;
+      min-height: 16px;
+    }
+    #msg.err { color: #fca5a5; }
+  </style>
+</head>
+<body>
+  <h2>Export Solutions to PDF</h2>
+
+  <button class="btn primary" data-mode="wrong_skipped">
+    <span>Wrong &amp; Skipped Only</span><span>→</span>
+  </button>
+  <button class="btn" data-mode="all">
+    <span>Whole Page (All Questions)</span><span>→</span>
+  </button>
+  <button class="btn" data-mode="wrong">
+    <span>Wrong Only</span><span>→</span>
+  </button>
+  <button class="btn" data-mode="skipped">
+    <span>Skipped Only</span><span>→</span>
+  </button>
+
+  <label class="opt">
+    <input type="checkbox" id="autoPrint">
+    Auto-open Print dialog
+  </label>
+
+  <div id="msg"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
