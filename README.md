@@ -2,16 +2,15 @@
 
 A lightweight, one-click Chromium browser extension that exports full test **Solutions** pages (including all 65+ questions, diagrams, and answer highlights) into a clean, printable PDF—bypassing nested scrollbars, fixed-height iframes, lazy-loaded images, and blank-page print bugs.
 
----
 
-## Why This Extension Exists
+<!-- ## Why This Extension Exists
 
 Many online test portals (such as GO Classes AIMTs) render the entire test interface inside a fixed-height scrollable container or embedded frame while keeping the same browser URL across different views. Because of this:
 - Standard `Ctrl + P` printing clips after Page 1 or produces blank white pages.
 - Full-page screenshot tools stop at the outer viewport or truncate tall pages (Chromium caps PNG height around ~16,384 px).
 - External "URL-to-PDF" websites cannot access authenticated sessions or navigate past the course player shell.
 
-This extension runs directly inside your already logged-in browser tab, automatically locates the active Solutions frame, scrolls to force-load all lazy question images, strips broken print-blocking CSS, and opens a clean tab ready for **Save as PDF**.
+This extension runs directly inside your already logged-in browser tab, automatically locates the active Solutions frame, scrolls to force-load all lazy question images, strips broken print-blocking CSS, and opens a clean tab ready for **Save as PDF**. -->
 
 ---
 
