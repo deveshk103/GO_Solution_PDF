@@ -30,7 +30,8 @@ This extension runs directly inside your already logged-in browser tab, automati
 ## Installation (From `.rar` Archive)
 
 ### 1. Download & Extract
-1. Download the `.rar` archive from this GitHub repository (from the **Releases** section or main repo page).
+1. Download the `.rar` archive from this GitHub repository (from the <img width="108" height="32" alt="image" src="https://github.com/user-attachments/assets/c8f4361a-21eb-4a5f-8fd0-e312c7770fb1" /> click on download zip.
+).
 2. Right-click the downloaded `.rar` file and extract it using **WinRAR**, **7-Zip**, or your OS archive extractor.
 3. Open the extracted folder and verify that it contains these 4 files directly inside:
    - `manifest.json`
