@@ -101,18 +101,6 @@ Follow this exact path:
 
 ---
 
-## Project Structure
-
-```text
-solutions-pdf-ext/
-├── manifest.json   # Extension configuration (Manifest V3)
-├── background.js   # Detects the Solutions frame, scrolls & extracts clean HTML
-├── print.html      # Clean printable layout wrapper
-└── print.js        # Loads extracted content, awaits image decoding, triggers print
-```
-
----
-
 ## Disclaimer
 
 This tool is intended for personal study and offline revision of tests you already have legitimate access to. Please respect the copyright and terms of service of your course provider.
