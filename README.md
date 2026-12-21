@@ -16,6 +16,8 @@ This extension runs directly inside your already logged-in browser tab, automati
 ---
 
 ## Features
+<img width="859" height="90" alt="image" src="https://github.com/user-attachments/assets/93f387bd-daf7-4b51-ac48-2dc211f7552a" />
+<img width="273" height="275" alt="image" src="https://github.com/user-attachments/assets/37bc2b32-ca8a-4c12-bc3d-cad0a3db2dc7" />
 
 - **1-Click Export:** No DevTools, no scripts to paste, and no local server required.
 - **Full Question Capture:** Automatically scrolls the inner container to load all lazy-loaded question images (e.g., all 65 questions).
